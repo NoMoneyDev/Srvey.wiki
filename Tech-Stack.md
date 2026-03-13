@@ -5,4 +5,4 @@
 - FastAPI
 
 ### Database
-- MySQL
+- MongoDB
