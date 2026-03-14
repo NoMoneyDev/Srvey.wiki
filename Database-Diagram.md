@@ -1,1 +1,3 @@
-<img width="1116" height="1552" alt="image_2026-03-14_154920001" src="https://github.com/user-attachments/assets/8dcad0b7-782f-4d1c-b209-1f8bb20a9ed7" />
+<img width="448" height="1514" alt="image_2026-03-14_155004474" src="https://github.com/user-attachments/assets/9fc3ef0a-5d96-4453-bef4-af0b1bd7b274" />
+
+[Mermaid Link](https://mermaid.ai/live/edit#pako:eNqNUsFuwjAM_ZXI54Ja2g7IbWLXSZumXbZOU9SYNhJNWJqwscK_L7RpB2NC-OQ8vzw_W24gVxyBAuo7wQrNqkwSF881arLbjUa7hjxZvcEtoWShkRm8QHhg2ohcrAeWr3jeo8XaCCUds2QbTxnAA0k15FbWn066pxx1a7r8ELXRQhZE8DNIsgrPQKyYWHXo_sTYZcne2usb-fBp_VvtjLoaa5P6RH-Y6irTvfrfghPPSyVyPNH2G7pK2brFvV_o-E9tmMg3hQAKLThQoy0GUKF223RPaA1kYEp0KwfqUo5LZlcmg0wevq2ZfFGq6n9qZYsS6JKtaveya-7OxB_dgGqUHPVCWWmATuJo3qoAbeALaDJPxtM4ScM0nYVpGE1uAtgCTcPxNJm7mESRw-N4H8B32zccz6ZpAMiFUfq-O_T23vc_8Qnriw)
